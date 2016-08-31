@@ -159,7 +159,7 @@ If you find that the citation ordering is not the way that you like it, [choose 
 
 |# |Image |
 |----|----|
-|**1.**| <br/><p align="center"><img src="http://i.imgur.com/GHn6bhy.png?1" alt="Reference List Main Menu" /></p>
+|**1.**| <br/><p align="center"><http://i.imgur.com/BhjkkIV.png?1" width="50%" alt="Reference List Main Menu" /></p>
 |**2.**| <br/><p align="center"><img src="http://i.imgur.com/jkgwTHe.png?1" width="50%" alt="Secondary Menu" /></p>
 |**3.**| <br/><p align="center"><img src="http://i.imgur.com/BYIBejN.png?1" alt="Automatic Reference Insertion" width="75%" /></p>
 |**4.**| <br/><p align="center"><img src="http://i.imgur.com/dClo8fs.png?1" alt="Manual Reference Window" width="50%" /></p>
