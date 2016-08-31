@@ -27,7 +27,7 @@
 ### Adding References Automatically
 
 1. Click `Add References to Reference List` button [\[1b\]](#visual-aids).
-2. Type a _comma-separated_ list of one or more PMIDs or DOIs in the window that pops up [[3]](#visual-aids).
+2. Type a _comma-separated_ list of one or more PMIDs or DOIs in the window that pops up [\[3\]](#visual-aids).
 3. Click `Add Reference` [\[3c\]](#visual-aids).
 
 ### Adding References Manually
