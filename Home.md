@@ -2,13 +2,13 @@
 # Documentation
 
 ### Adding References
-- [Adding References Automatically](#adding-references-automatically)
-- [Adding References Manually](#adding-references-manually)
-- [Adding References Using RIS File](#adding-references-using-ris-file)
+- [Adding references automatically](#adding-references-automatically)
+- [Adding references manually](#adding-references-manually)
+- [Adding references using RIS file](#adding-references-using-ris-file)
 
 ### Removing References
-- [Removing One or More Single References](#removing-one-or-more-single-references)
-- [Removing All References](#removing-all-references)
+- [Removing one or more single references](#removing-one-or-more-single-references)
+- [Removing all references](#removing-all-references)
 
 ### Citing References
 - [Citing references at the same time the reference is added](#citing-references-at-the-same-time-the-reference-is-added)
@@ -18,19 +18,34 @@
 - [Changing citation style](#changing-citation-style)
 - [Using a custom citation style](#using-a-custom-citation-style)
 
+### Static Publication Lists
+- [Inserting static publication lists](#inserting-static-publication-lists)
+- [Removing static publication lists](#removing-static-publication-lists)
+
 ### Miscellaneous
 - [Pinning reference list](#pinning-reference-list)
 - [Changing citation number or position](#changing-citation-number-or-position)
 
+### Keyboard Shortcuts
+
+> Feel free to request more!
+
+PC/Linux | Mac | Action
+----|----|----
+<kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>r</kbd> | <kbd>cmd</kbd> + <kbd>alt</kbd> + <kbd>r</kbd> | Open the `Add References` menu
+
+### Tips 'n Tricks
+- Double click on `Cited Items` or `Uncited Items` to fully expand that list while simultaneously collapsing the other.
+
 ----
 
-### Adding References Automatically
+### Adding references automatically
 
 1. Click `Add References to Reference List` button [\[1b\]](#visual-aids).
 2. Type a _comma-separated_ list of one or more PMIDs or DOIs in the window that pops up [\[3\]](#visual-aids).
 3. Click `Add Reference` [\[3c\]](#visual-aids).
 
-### Adding References Manually
+### Adding references manually
 1. Click `Add References to Reference List` button [\[1b\]](#visual-aids).
 2. Click `Add Manually` button [\[3a\]](#visual-aids).
 3. Select your citation type from the dropdown list on the top [\[4a\]](#visual-aids).
@@ -40,7 +55,7 @@
 4. Fill out as much information about the reference as you can in the form below. Items highlighted in red are mandatory.
 6. When finished, click `Add Reference`.
 
-### Adding References Using RIS File
+### Adding references using RIS file
 > **Note:** Currently, users are able to import entire reference lists using the widely available [RIS format](http://referencemanager.com/training/ris-format). This section assumes that you have already exported a `.ris` file from your reference manager, PubMed, or some other web service.
 
 1. Click the "hamburger menu" icon to open the secondary menu [\[1e\]](#visual-aids).
@@ -48,17 +63,21 @@
 3. Click the `Choose File` button [\[5a\]](#visual-aids) and select your `.ris` file.
 4. Click `Import` [\[5b\]](#visual-aids) to import the references to your `uncited` list.
 
-### Removing One or More Single References
+---
+
+### Removing one or more single references
 > **Note:** This action will delete references from your reference list, your bibliography, and all locations where it has been cited in the document. It will also adjust your inline citation numbers in your document automatically after the action has taken place.
 
 1. Click on one or more references in either the `Cited Items` or `Uncited Items` lists to select them. Selected items have a blue left border [\[6a,6b\]](#visual-aids)
 2. Click `Remove selected items from reference list` to remove the selected references [\[1c\]](#visual-aids).
 
-### Removing All References
+### Removing all references
 > **Note:** This is the **single-most destructive action** that you can perform. Be very cautious when doing this as it will delete all traces of references that you have added to your reference list, document, and bibliography.
 
 1. Click the "hamburger menu" button to expose the secondary menu [\[1e\]](#visual-aids).
 2. Click the `Delete all references` button [\[2c\]](#visual-aids).
+
+---
 
 ### Citing references at the same time the reference is added
 1. Be sure the carat is located at the postion that you want your citation added in the document.
@@ -72,6 +91,7 @@
 2. Select all items that you'd like to cite at the current position (selected items have a blue left border [\[6a,6b\]](#visual-aids)).
 3. Click `Insert Selected References` [\[1a\]](#visual-aids).
 
+---
 
 ### Changing citation style
 ##### Permanently
@@ -84,7 +104,7 @@
 
 
 1. Click the "hamburger menu" button to expose the secondary menu [\[1e\]](#visual-aids).
-2. Choose a citation style from the dropdown menu [\[2e\]](#visual-aids).
+2. Choose a citation style from the dropdown menu [\[2f\]](#visual-aids).
 
 ### Using a custom citation style
 1. Visit [this link](http://editor.citationstyles.org/about/) to create a fully custom citation style, or make tweaks to an existing style. Documentation for this service can be [found here](https://github.com/citation-style-language/csl-editor/wiki/User-guide-for-the-CSL-Editor).
@@ -104,6 +124,23 @@
 7. The custom style will now be accessible from the reference list.
     <p align="center"><img src="http://i.imgur.com/SrFiimQ.png" alt="Custom Style Reference List" width="300px" /></p>
 
+---
+
+### Inserting static publication lists
+> **Note:** Once a static publication list is inserted in the document, it will persist exactly the same state until manually deleted. See [this issue comment](https://github.com/dsifford/academic-bloggers-toolkit/issues/123#issuecomment-243014419) for a more information on this. 
+
+1. Be sure the carat is located in the position where you'd like the static publication list to be placed in your document.
+2. Click on one or more references in either the `Cited Items` or `Uncited Items` lists to select them. Selected items have a blue left border. [\[6a,6b\]](#visual-aids)
+3. Click the "hamburger menu" button [\[1e\]](#visual-aids) to open the menu.
+4. Click the "Insert Static Publication List" icon. [\[2d\]](#visual-aids)
+
+### Removing static publication lists
+
+1. Click the publication list that you'd like to remove with your mouse to select it.
+2. Press <kbd>backspace</kbd> or <kbd>delete</kbd> to remove it.
+
+---
+
 ### Pinning reference list
 1. Click the pin icon [\[1d\]](#visual-aids) to toggle floating mode.
 
@@ -122,9 +159,9 @@ If you find that the citation ordering is not the way that you like it, [choose 
 
 |# |Image |
 |----|----|
-|**1.**| <p align="center"><img src="http://i.imgur.com/GHn6bhy.png?1" alt="Reference List Main Menu" /></p>
-|**2.**| <p align="center"><img src="http://i.imgur.com/DqmSRwx.png?1" alt="Secondary Menu" /></p>
-|**3.**| <p align="center"><img src="http://i.imgur.com/BYIBejN.png?1" alt="Automatic Reference Insertion" width="75%" /></p>
-|**4.**| <p align="center"><img src="http://i.imgur.com/dClo8fs.png?1" alt="Manual Reference Window" width="50%" /></p>
-|**5.**| <p align="center"><img src="http://i.imgur.com/r00LD73.png?1" alt="RIS Import Menu" width="75%" /></p>
-|**6.**| <p align="center"><img src="http://i.imgur.com/o9p5biN.png?1" alt="Cited and Uncited Lists" height="400px" /></p>
+|**1.**| <br/><p align="center"><img src="http://i.imgur.com/GHn6bhy.png?1" alt="Reference List Main Menu" /></p>
+|**2.**| <br/><p align="center"><img src="http://i.imgur.com/jkgwTHe.png?1" width="50%" alt="Secondary Menu" /></p>
+|**3.**| <br/><p align="center"><img src="http://i.imgur.com/BYIBejN.png?1" alt="Automatic Reference Insertion" width="75%" /></p>
+|**4.**| <br/><p align="center"><img src="http://i.imgur.com/dClo8fs.png?1" alt="Manual Reference Window" width="50%" /></p>
+|**5.**| <br/><p align="center"><img src="http://i.imgur.com/r00LD73.png?1" alt="RIS Import Menu" width="75%" /></p>
+|**6.**| <br/><p align="center"><img src="http://i.imgur.com/o9p5biN.png?1" alt="Cited and Uncited Lists" height="400px" /></p>
