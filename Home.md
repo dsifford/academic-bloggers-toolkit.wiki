@@ -51,7 +51,7 @@
 ### Removing One or More Single References
 > **Note:** This action will delete references from your reference list, your bibliography, and all locations where it has been cited in the document. It will also adjust your inline citation numbers in your document automatically after the action has taken place.
 
-1. Click on one or more references in either the `Cited Items` or `Uncited Items` lists to select them. Selected items have a blue left border [[6a,6b]](#visual-aids)
+1. Click on one or more references in either the `Cited Items` or `Uncited Items` lists to select them. Selected items have a blue left border [\[6a,6b\]](#visual-aids)
 2. Click `Remove selected items from reference list` to remove the selected references [\[1c\]](#visual-aids).
 
 ### Removing All References
@@ -69,7 +69,7 @@
 > **Note:** References cited from the **Uncited List** will be brought into the cited list automatically as they are cited.
 
 1. Be sure the carat is located at the postion that you want your citation added in the document.
-2. Select all items that you'd like to cite at the current position (selected items have a blue left border [[6a,6b]](#visual-aids)).
+2. Select all items that you'd like to cite at the current position (selected items have a blue left border [\[6a,6b\]](#visual-aids)).
 3. Click `Insert Selected References` [\[1a\]](#visual-aids).
 
 
