@@ -13,6 +13,7 @@
 ### Citing References
 - [Citing references at the same time the reference is added](#citing-references-at-the-same-time-the-reference-is-added)
 - [Citing references after the reference has been added](#citing-references-after-the-reference-has-been-added)
+- [Adding additional references to existing citation blocks](#adding-additional-references-to-existing-citation-blocks)
 
 ### Citation Styles
 - [Changing citation style](#changing-citation-style)
@@ -20,6 +21,7 @@
 
 ### Static Publication Lists
 - [Inserting static publication lists](#inserting-static-publication-lists)
+- [Adding references to existing static publication lists](#adding-references-to-existing-static-publication-lists)
 - [Removing static publication lists](#removing-static-publication-lists)
 
 ### Miscellaneous
@@ -33,10 +35,10 @@
 PC/Linux | Mac | Action
 ----|----|----
 <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>r</kbd> | <kbd>cmd</kbd> + <kbd>alt</kbd> + <kbd>r</kbd> | Open the `Add References` menu
+<kbd>ctrl</kbd> + <kbd>z</kbd> | <kbd>cmd</kbd> + <kbd>z</kbd> | Undo last change
 
 ### Tips 'n Tricks
 - Double click on `Cited Items` or `Uncited Items` to fully expand that list while simultaneously collapsing the other.
-
 ----
 
 ### Adding references automatically
@@ -91,6 +93,11 @@ PC/Linux | Mac | Action
 2. Select all items that you'd like to cite at the current position (selected items have a blue left border [\[6a,6b\]](#visual-aids)).
 3. Click `Insert Selected References` [\[1a\]](#visual-aids).
 
+### Adding additional references to existing citation blocks
+1. Click the citation block to select it.
+2. Select all additional items that you'd like to add to the citation block in the reference list.
+3. Click `Insert Selected References` [\[1a\]](#visual-aids).
+
 ---
 
 ### Changing citation style
@@ -133,6 +140,13 @@ PC/Linux | Mac | Action
 2. Click on one or more references in either the `Cited Items` or `Uncited Items` lists to select them. Selected items have a blue left border. [\[6a,6b\]](#visual-aids)
 3. Click the "hamburger menu" button [\[1e\]](#visual-aids) to open the menu.
 4. Click the "Insert Static Publication List" icon. [\[2d\]](#visual-aids)
+
+### Adding references to existing static publication lists
+
+1. Click an existing publication list to select to.
+2. Select all additional references that you'd like to the selected publication list from the reference list.
+3. Click the "hamburger menu" button [\[1e\]](#visual-aids) to open the menu.
+4. Click the "Insert Static Publication List" icon to insert the selected references into the selected static publication list. [\[2d\]](#visual-aids) 
 
 ### Removing static publication lists
 
