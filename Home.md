@@ -39,6 +39,7 @@ PC/Linux | Mac | Action
 
 ### Tips 'n Tricks
 - Double click on `Cited Items` or `Uncited Items` to fully expand that list while simultaneously collapsing the other.
+
 ----
 
 ### Adding references automatically
