@@ -4,6 +4,7 @@
 ### Adding References
 - [Adding references automatically](#adding-references-automatically)
 - [Adding references manually](#adding-references-manually)
+- [Adding webpage references automatically using URL](#adding-webpage-references-automatically-using-url)
 - [Adding references using RIS file](#adding-references-using-ris-file)
 
 ### Removing References
@@ -57,6 +58,15 @@ PC/Linux | Mac | Action
     - If you need to remove a contributor, click the `x` button beside the contributor's name [\[4d\]](#visual-aids).
 4. Fill out as much information about the reference as you can in the form below. Items highlighted in red are mandatory.
 6. When finished, click `Add Reference`.
+
+### Adding webpage references automatically using URL
+> **Note:** Some webpages actively prevent metadata scraping. These sites will not work (and you'll receive an error message letting you know). Additionally, sites behind a paywall will not work (e.g. www.wsj.com).
+
+1. Click `Add References to Reference List` button [\[1b\]](#visual-aids).
+2. Click `Add Manually` button [\[3a\]](#visual-aids).
+3. Enter the URL for the desired webpage in the `Autocite` input field and click `Search` or press <kbd>Enter</kbd>.
+4. The fields will then become populated with all the information the plugin was able to scrape from the web page (be sure to double-check this information for accuracy).
+5. When finished, click `Add Reference`.
 
 ### Adding references using RIS file
 > **Note:** Currently, users are able to import entire reference lists using the widely available [RIS format](http://referencemanager.com/training/ris-format). This section assumes that you have already exported a `.ris` file from your reference manager, PubMed, or some other web service.
