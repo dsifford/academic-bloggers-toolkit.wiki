@@ -36,6 +36,7 @@
 PC/Linux | Mac | Action
 ----|----|----
 <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>r</kbd> | <kbd>cmd</kbd> + <kbd>alt</kbd> + <kbd>r</kbd> | Open the `Add References` menu
+<kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>p</kbd> | <kbd>cmd</kbd> + <kbd>alt</kbd> + <kbd>p</kbd> | Pin/Unpin reference list
 <kbd>ctrl</kbd> + <kbd>z</kbd> | <kbd>cmd</kbd> + <kbd>z</kbd> | Undo last change
 
 ### Tips 'n Tricks
