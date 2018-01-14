@@ -131,17 +131,9 @@ PC/Linux | Mac | Action
     <p align="center"><img src="http://i.imgur.com/OdhgxHw.png" alt="Save CSL Style" width="50%" /></p>
 3. In the next window that pops up, select `Save to Disk` to save to your computer.
     <p align="center"><img src="http://i.imgur.com/nvhl3dD.png?1" alt="CSL Save to Disk" width="50%" /></p>
-4. Upload the file to your WordPress site using the WordPress Media Manager and copy the direct URL to the file.
-    <p align="center"><img src="http://i.imgur.com/cQ4mZbs.png?1" alt="Upload Custom CSL" width="75%" /></p>
-5. Paste the URL in the field shown below.
-    <p align="center"><img src="http://i.imgur.com/Ay1G01f.png?1" alt="Paste Custom CSL URL" width="75%" /></p>
-
-    > **Note:** Selecting the radio button labelled `Use custom citation style by default` is completely optional. If checked, then the style will automatically be used as default for new posts. If not, you will still be able to choose the style from the reference list.
+4. Navigate to the ABT options page and in the citation style panel, choose "Custom".
+5. Use the file upload input box to upload the `.csl` file that you just created.
 6. Click Update.
-
-    > **Note:** The URL will be verified by the plugin and converted from a URL to a path automatically. In other words, if you notice that the URL changes after clicking the Update button, that means everything worked!
-7. The custom style will now be accessible from the reference list.
-    <p align="center"><img src="http://i.imgur.com/SrFiimQ.png" alt="Custom Style Reference List" width="300px" /></p>
 
 ---
 
