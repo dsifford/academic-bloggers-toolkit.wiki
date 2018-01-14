@@ -1,5 +1,4 @@
 ![ABT Banner](http://i.imgur.com/UxBG7NB.png)
-# Documentation
 
 ### Adding References
 - [Adding references automatically](#adding-references-automatically)
