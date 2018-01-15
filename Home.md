@@ -2,6 +2,9 @@
 
 # Documentation
 
+### Installing or re-installing the plugin
+- [Setting global citation style](#setting-global-citation-style)
+
 ### Adding References
 - [Adding references automatically](#adding-references-automatically)
 - [Adding references manually](#adding-references-manually)
@@ -44,6 +47,9 @@ PC/Linux | Mac | Action
 - Double click on `Cited Items` or `Uncited Items` to fully expand that list while simultaneously collapsing the other.
 
 ----
+### Setting global citation style
+
+After installing or re-installing, the default citation style needs to be changed to the desired style.  The default is American Medical Association.  It can be changed by typing in the name of the desired style and clicking on the Update button at the bottom right of the field.  The field is a dropdown menu showing the styles starting with the letters typed into the field. For technical reasons, the field cannot recognize standard abbreviations for styles (e.g., APA for American Psychological Association).  Thus start typing the full name and then select the desired version of the APA style from those shown on the dropdown menu.
 
 ### Adding references automatically
 
